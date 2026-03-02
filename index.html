@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Gửi Phương ❤️</title>
+    <style>
+        body { background: #ffeaa7; text-align: center; font-family: 'Arial', sans-serif; height: 100vh; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; margin: 0; }
+        h1 { color: #d63031; font-size: 3em; text-shadow: 2px 2px 4px rgba(0,0,0,0.1); }
+        .btn-group { margin-top: 50px; position: relative; width: 100%; height: 300px; }
+        button { padding: 15px 40px; font-size: 20px; border-radius: 50px; border: none; cursor: pointer; transition: 0.2s; position: absolute; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
+        #yes { background-color: #55efc4; left: 40%; transform: translateX(-50%); color: white; }
+        #no { background-color: #ff7675; left: 60%; transform: translateX(-50%); color: white; }
+    </style>
+</head>
+<body>
+    <h1>Phương có yêu Tiến không? ❤️</h1>
+    <div class="btn-group">
+        <button id="yes" onclick="win()">CÓOOO!</button>
+        <button id="no" onmouseover="moveButton()">KHÔNG</button>
+    </div>
+
+    <script>
+        function moveButton() {
+            const btnNo = document.getElementById('no');
+            const x = Math.random() * (window.innerWidth - btnNo.offsetWidth);
+            const y = Math.random() * (window.innerHeight - btnNo.offsetHeight);
+            btnNo.style.left = x + 'px';
+            btnNo.style.top = y + 'px';
+            btnNo.style.transform = 'none';
+        }
+        function win() {
+            alert("Tớ biết mà! 🥰 Tối nay mình đi nhà nghỉ nhé Phương!");
+            window.location.href = "https://www.facebook.com/messages/t/your_id"; // Thay link mess của bạn vào đây
+        }
+    </script>
+</body>
+</html>
